@@ -8,7 +8,7 @@
     {
       "name": "e3dex-open",
       "source": "./plugins/e3dex-open",
-      "description": "AVEVA E3D PIPE·Structures·장비·PLAN 작업 도구 (무료 · 로그인 없이 바로 사용)"
+      "description": "AVEVA E3D PIPE·Structures·장비·PLAN 작업 도구 및 E3D 2.10 전 16개 도메인(DB/Clash·서포트/MDS·Draw/ABA/ADP·Isodraft·Spooler·Paragon·Interop) 스킬 스위트 (무료 · 로그인 없이 바로 사용)"
     }
   ]
 }
